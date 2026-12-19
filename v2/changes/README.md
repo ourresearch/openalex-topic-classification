@@ -1,8 +1,11 @@
 # What changed: topics before and after version 2
 
 On 6 October 2026 OpenAlex replaced every work's topics with the [version 2 model](../). **The topics themselves did
-not change**: same 4,516 topics, names, IDs, subfields, fields and domains. What changed is which works are in each.
-These files show where works moved, so you can check your own reports.
+not change** with the model: same 4,516 topics, names, IDs, subfields, fields and domains. What changed is which works
+are in each. These files show where works moved, so you can check your own reports. They roll topics up by the
+hierarchy of 5 October 2026: in November 2026, 1,001 topics moved to another subfield and 87 were renamed (see
+[Topic hierarchy changes](https://help.openalex.org/data/topic-hierarchy-changes/)), so the API groups some works
+differently today.
 
 Counts are by **primary topic** (each work counts once), over every work the new model scored (475,958,097 works with
 a title or abstract, 5 October 2026). "Old" is version 1's primary topic on 5 October; "new" is version 2's.

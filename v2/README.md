@@ -5,7 +5,12 @@ How [OpenAlex](https://openalex.org) decides what a work is about. Every work ge
 work's topics to the model in this folder. This is **version 2.0.0** (see the [changelog](CHANGELOG.md)); version 1,
 the model it replaces, is in [v1/](../v1/).
 
-**The topics themselves do not change.** Same 4,516 topics, same names, same keywords, same hierarchy, same IDs. The
+**The topics themselves did not change with the model.** Same 4,516 topics, same names, same keywords, same hierarchy,
+same IDs as before October 2026. (Since then, in November 2026, 87 topics were renamed and 1,001 moved to another
+subfield, many of them to another field or domain: every change is on
+[Topic hierarchy changes](https://help.openalex.org/data/topic-hierarchy-changes/). The API always has each topic's
+current name and place, and [`data/topics/topics_current.json`](data/topics/topics_current.json) has them as of
+19 December 2026; [`data/topics/topics.json`](data/topics/topics.json) keeps them as the model was trained.) The
 topics are the citation clusters [CWTS](https://www.leidenmadtrics.nl/articles/an-open-approach-for-classifying-research-publications)
 built from OpenAlex in 2024; version 1 learned to predict a work's cluster. Version 2 assigns each work to the topics
 that match its title and abstract, which is what most people expect a topic to mean. Only the assignments change.

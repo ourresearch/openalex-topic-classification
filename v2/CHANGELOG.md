@@ -3,7 +3,10 @@
 The topic model uses [semantic versioning](https://semver.org). A **major** version replaces the approach. A **minor**
 version retrains the model (new labels, a new backbone or recipe) and re-tags the corpus. A **patch** fixes code or
 documentation without changing any assignment. Every release reports its test read here. The topics themselves
-(names, keywords, hierarchy, IDs) are not versioned here; no version of this model changes them.
+(names, keywords, hierarchy, IDs) are not versioned here; no version of this model changes them. They can change
+independently of the model: in November 2026, 87 topics were renamed and 1,001 moved to another subfield, all listed on
+[Topic hierarchy changes](https://help.openalex.org/data/topic-hierarchy-changes/). `data/topics/topics.json` keeps
+them as this model was trained; `data/topics/topics_current.json` (and the API) has them as they are now.
 
 ## 2.0.0 (October 2026)
 
